@@ -6,6 +6,7 @@
 
 Keep your bot alive 24/7 — human-like rate limiting, automatic retry with backoff, and connection health monitoring.
 
+[![test](https://github.com/denjilimit/baileys-shield/actions/workflows/test.yml/badge.svg)](https://github.com/denjilimit/baileys-shield/actions/workflows/test.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)]()
 [![types included](https://img.shields.io/badge/types-included-blue.svg)]()
