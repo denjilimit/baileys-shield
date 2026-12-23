@@ -1,0 +1,51 @@
+{
+  "name": "baileys-shield",
+  "version": "0.1.0",
+  "description": "Reliability & anti-ban layer for Baileys WhatsApp bots — smart rate limiting, message queue with retry/backoff, and health monitoring. Keep your bot alive 24/7.",
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "bot",
+    "anti-ban",
+    "antiban",
+    "rate-limit",
+    "rate-limiter",
+    "reliability",
+    "queue",
+    "message-queue",
+    "whatsapp-bot"
+  ],
+  "homepage": "https://github.com/denjilimit/baileys-shield#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/denjilimit/baileys-shield.git"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.4.0"
+  }
+}
